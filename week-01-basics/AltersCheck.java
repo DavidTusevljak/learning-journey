@@ -26,7 +26,13 @@ public class AltersCheck {
         System.out.println("Haarfarbe: " + haarFarbe);
         System.out.println("Augenfarbe: " + augenFarbe);
         System.out.println("Geschlecht: " + geschlecht);
-        
+        if (alter >= 18) {
+            System.out.println("Status: Du bist volljährig.");
+        } else if (alter >= 14) {
+            System.out.println("Status: Du bist Jugendlicher (noch " + (18 - alter) + " Jahre bis 18).");
+        } else {
+            System.out.println("Status: Du bist ein Kind (noch " + (18 - alter) + " Jahre bis 18).");
+        }
         scanner.close();
     }
 }
