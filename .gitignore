@@ -28,3 +28,6 @@ venv/
 *.jar
 out/
 target/
+# meine Bücher
+.DS_Store
+literatur/
